@@ -1,0 +1,5 @@
+*.exe
+users.txt
+accounts.txt
+transactions.txt
+.vscode/
